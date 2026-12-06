@@ -1,0 +1,37 @@
+{
+  "source_file": "hotel_bookings.csv",
+  "rows_read": 119390,
+  "rows_processed": 119390,
+  "rows_exported": 119390,
+  "source_columns": 32,
+  "date_range": {
+    "start": "2015-07-01",
+    "end": "2017-08-31"
+  },
+  "missing_values_in_source": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "quality_checks": {
+    "negative_adr_records": 1,
+    "valid_adr_records": 119389,
+    "missing_guest_metric_records": 4,
+    "valid_guest_metric_records": 119386,
+    "invalid_arrival_dates": 0,
+    "invalid_or_negative_night_records": 0,
+    "valid_cancellation_records": 119390,
+    "completed_checkout_records": 75166,
+    "completed_records_with_valid_nights": 75166
+  },
+  "processing_policy": [
+    "Seluruh baris sumber dipertahankan.",
+    "Tidak dilakukan penghapusan berdasarkan baris identik.",
+    "File dataset mentah tidak diubah.",
+    "Missing values tidak diisi secara sembarangan.",
+    "Jumlah tamu dihitung ketika seluruh komponennya tersedia dan valid.",
+    "Nilai kategori kosong diberi label Tidak diketahui pada kolom tampilan.",
+    "ADR negatif dicatat sebagai anomali dan tidak digunakan sebagai tarif valid."
+  ]
+}
