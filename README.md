@@ -429,7 +429,10 @@ Aplikasi dapat dipublikasikan dari repository GitHub menggunakan Vercel dengan l
 
 ## Referensi
 
-Antonio, N., de Almeida, A., & Nunes, L. (2019). *Hotel booking demand datasets*. Data in Brief, 22, 41–49. [https://doi.org/10.1016/j.dib.2018.11.126](https://doi.org/10.1016/j.dib.2018.11.126)
+1. Antonio, N., de Almeida, A., & Nunes, L. (2019). *Hotel booking demand datasets*. *Data in Brief, 22*, 41–49. https://doi.org/10.1016/j.dib.2018.11.126  
+   **Artikel lengkap dan materi pendukung:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6297060/
+
+2. Mostipak, J. (n.d.). *Hotel Booking Demand* [Dataset]. Kaggle. https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
 
 ---
 
