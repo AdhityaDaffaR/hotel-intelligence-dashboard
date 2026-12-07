@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 :root {
@@ -6,7 +7,7 @@
   --surface-soft: #f8fafb;
   --text-primary: #172b3a;
   --text-secondary: #647583;
-  --text-muted: #91a0aa;
+  --text-muted: #687985;
   --border: #e8edef;
   --border-strong: #dce5e8;
   --navy: #17364a;
@@ -132,7 +133,7 @@ a {
 .nav-section-label {
   padding: 0 11px;
   margin-bottom: 11px;
-  color: #93a1aa;
+  color: #687985;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 1.15px;
@@ -235,7 +236,7 @@ a {
 }
 
 .source-card-content small {
-  color: #81918e;
+  color: #687985;
   font-size: 9px;
 }
 
@@ -251,11 +252,11 @@ a {
   font-size: 8px;
   font-weight: 800;
   letter-spacing: 0.9px;
-  color: #81909a;
+  color: #687985;
 }
 
 .sidebar-footer span:last-child {
-  color: #a1adb5;
+  color: #687985;
   font-size: 9px;
 }
 
@@ -297,19 +298,19 @@ a {
   align-items: center;
   gap: 8px;
   margin-bottom: 7px;
-  color: #91a0a9;
+  color: #687985;
   font-size: 9px;
   font-weight: 750;
   letter-spacing: 0.95px;
 }
 
 .breadcrumb strong {
-  color: var(--teal);
+  color: var(--teal-dark);
   font-weight: 800;
 }
 
 .breadcrumb-separator {
-  color: #c3cdd1;
+  color: #a0adb4;
 }
 
 .topbar-heading h1 {
@@ -439,7 +440,7 @@ a {
   display: flex;
   align-items: center;
   gap: 7px;
-  color: #87959e;
+  color: #687985;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.5px;
@@ -453,7 +454,7 @@ a {
 }
 
 .dataset-status small {
-  color: #8b9a9f;
+  color: #687985;
   font-size: 9px;
 }
 
@@ -484,7 +485,7 @@ a {
 .section-tag {
   padding: 6px 9px;
   border-radius: 7px;
-  color: #74878a;
+  color: #526570;
   background: #edf3f2;
   font-size: 9px;
   font-weight: 700;
@@ -570,7 +571,7 @@ a {
 
 .metric-description {
   margin: 9px 0 0;
-  color: #98a5ac;
+  color: #687985;
   font-size: 9px;
   line-height: 1.5;
 }
@@ -609,7 +610,7 @@ a {
 
 .panel-subtitle {
   margin: 6px 0 0;
-  color: #8a99a2;
+  color: #687985;
   font-size: 9px;
   line-height: 1.5;
 }
@@ -622,7 +623,7 @@ a {
   place-items: center;
   border: 1px solid var(--border);
   border-radius: 9px;
-  color: #8b9ba2;
+  color: #687985;
   background: #fbfcfc;
 }
 
@@ -656,7 +657,7 @@ a {
 .chart-empty p {
   max-width: 255px;
   margin: 7px 0 0;
-  color: #97a4ab;
+  color: #687985;
   font-size: 9px;
   line-height: 1.7;
 }
@@ -705,7 +706,7 @@ a {
 .insight-content p,
 .data-note-content p {
   margin: 6px 0 0;
-  color: #8b9aa3;
+  color: #687985;
   font-size: 9px;
   line-height: 1.7;
 }
@@ -790,7 +791,7 @@ a {
     border: 1px solid var(--border);
     border-radius: 8px;
     background: white;
-    color: #73838c;
+    color: #5f707b;
   }
 
   .sidebar-backdrop {
@@ -1011,7 +1012,7 @@ a {
   border: 1px solid var(--border);
   border-radius: 8px;
   background: white;
-  color: #71828b;
+  color: #5f707b;
   font-size: 10px;
   font-weight: 650;
   transition: 160ms ease;
